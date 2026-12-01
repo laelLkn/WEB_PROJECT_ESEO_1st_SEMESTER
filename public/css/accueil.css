@@ -1,0 +1,355 @@
+:root {
+    --aeria-ink: #0F172A;
+    --aeria-muted: #64748B;
+    --aeria-line: #E2E8F0;
+    --aeria-gold: #C89B3C;
+    --aeria-gold-light: #F8F3E8;
+}
+.home_intro_title {
+    padding-top: 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 65px;
+    margin-left: 55px;
+    padding-bottom: 15px;
+    max-width: 650px;
+    font-weight: 800;
+    line-height: 52px;
+    letter-spacing: -1.3px;
+    color: #0F172A;
+    text-align: left;
+}
+
+.home_intro_text {
+    color: #64748B;
+    font-weight: 400;
+    margin-left: 55px;
+}
+
+.container_image_acceuil {
+    padding-right: 90px;
+    padding-left: 90px;
+}
+.image_acceuil {
+    border-radius: 15px;
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+    object-position: 45% 45%;
+}
+
+.image_acceuil:hover {
+    box-shadow: 0 12px 30px rgb(15 23 42 / 20%);
+}
+
+.home_services i {
+    color: var(--aeria-gold);
+}
+.home_service_card:hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transform: translateY(-2px);
+    cursor: pointer; 
+}
+
+.home_search {
+    margin: 24px 0;
+    padding-right: 90px;
+    padding-left: 90px;
+}
+
+.home_search_form {
+    padding: 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+}
+
+.home_search_form fieldset {
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+}
+
+.type_trajet_options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.type_trajet_options button {
+    padding: 8px 14px;
+    border: 1px solid #E2E8F0;
+    border-radius: 999px;
+    background-color: #F1F5F9;
+    color :var(--aeria-ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+
+.type_trajet_options button:not([aria-pressed="true"]):hover {
+    border-color: #CBD5E1;
+    background-color: var(--aeria-gold);
+}
+
+.home_search_label {
+    display: block;
+    margin-bottom: 6px;
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.home_search_input {
+    min-height: 46px;
+    border-color: #E2E8F0;
+    border-radius: 12px;
+    color: #0F172A;
+}
+
+.home_search_submit {
+    width: 100%;
+    min-height: 46px;
+    border: 0;
+    border-radius: 12px;
+    background-color: var(--aeria-gold);
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.home_service_card {
+    height: 100%;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+}
+.home_services {
+    margin: 40px 0;
+    padding-right: 90px;
+    padding-left: 90px;
+}
+
+.card-text {
+    margin-bottom: 0;
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.card-title {
+    margin-bottom: 8px;
+    color: #0F172A;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+i {
+    font-size: 18px;
+}
+.card-body {
+    padding: 20px;
+}
+
+#titre-destinations {
+    font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+    font-weight: 700;
+    padding-right: 90px;
+    padding-left: 90px;
+    padding-top: 10px;
+}
+
+#sous_titre_destinations {
+    color: var(--aeria-muted);
+    font-size: 1.05rem;
+    padding-right: 90px;
+    padding-left: 90px;
+    padding-top: 12px;
+    padding-bottom: 25px;
+}
+
+
+.home_destinations_heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    padding-bottom: 16px;
+}
+
+.home_destinations_all {
+    display: inline-flex;
+    align-items: start;
+    gap: 6px;
+    color: #0F172A;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    padding-right: 65px;
+}
+
+.icone_chevron {
+    padding-bottom: 13px;   
+}
+.home_destinations_all:hover {
+    color: var(--aeria-gold);
+}
+
+.destination_image_wrap {
+    aspect-ratio: 6 / 5; /* Donne la même forme à chaque cadre photo */
+    overflow: hidden;    /* Cache les parties de la photo qui dépassent */
+}
+
+.destination_image {
+    display: block;     /* Évite un petit espace sous l’image */
+    width: 100%;        /* Remplit toute la largeur du cadre */
+    height: 100%;       /* Remplit toute la hauteur du cadre */
+    object-fit: cover;  /* Recadre la photo sans l’étirer */
+    border-radius: 15px;
+}
+
+.destination_region {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    font-size: 14px;
+    opacity: 0.5;
+}
+
+.destination_body {
+    padding: 14px; /* Espace entre le contenu et le bord de la carte */
+}
+
+.destination_title_row h3 {
+    margin: 0; /* Retire la marge par défaut du titre */
+    color: #0F172A;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.destination_country {
+    margin: 4px 0 0; /* Petit espace au-dessus du pays */
+    color: #64748B;
+    font-size: 12px;
+}
+
+
+.destination_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.destination_footer p {
+    margin: 0;
+    color: #64748B;
+    font-size: 11px;
+}
+
+.destination_footer p span {
+    display: block;
+}
+
+.destination_footer strong {
+    color: #0F172A;
+    font-size: 15px;
+}
+
+.destination_footer button {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 50%;
+    background-color: #F1F5F9;
+    color: #0F172A;
+    cursor: pointer;
+}
+
+.destination_card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 15px;
+}
+
+.destination_card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgb(15 23 42 / 10%);
+}
+
+.destinations-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;      /* masque la barre (Firefox) */
+}
+
+.destinations-scroll::-webkit-scrollbar {
+    display: none;              /* masque la barre (Chrome) */
+}
+
+.destinations-scroll > div {
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+}
+
+.pays_scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 30px;
+}
+
+.pays_scroll > div {
+    flex: 0 0 280px;            /* largeur fixe de chaque carte */
+    scroll-snap-align: start;
+}
+
+/* Cartes pleine hauteur dans la ligne */
+.pays_scroll .country_card {
+    height: 100%;
+}
+
+.pays_scroll {
+    scrollbar-width: none;          /* Firefox */
+}
+
+.pays_scroll::-webkit-scrollbar {
+    display: none;                  /* Chrome, Safari, Edge */
+}
+
+#titre-explorer-pays {
+    font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+    font-weight: 700;
+    padding-right: 90px;
+    padding-left: 90px;
+    padding-top: 55px;
+}
+
+#sous_titre_explorer_pays{
+    color: var(--aeria-muted);
+    font-size: 1.05rem;
+    padding-top: 12px;
+    padding-bottom: 25px;
+    padding-right: 90px;
+    padding-left: 90px;
+}
+
+.service_link {
+    text-decoration: none;    /* enlève le soulignement */
+    color: inherit;           /* garde les couleurs d'origine */
+    display: block;
+}

@@ -1,0 +1,408 @@
+/* ========== PAGE MES RÉSERVATIONS ========== */
+
+:root {
+    --aeria-ink: #0F172A;
+    --aeria-muted: #64748B;
+    --aeria-line: #E2E8F0;
+    --aeria-gold: #C89B3C;
+    --aeria-gold-light: #F8F3E8;
+}
+
+.page-reservations section {
+    max-width: 1000px;
+    margin: 0 auto 56px;
+    padding: 0 24px;
+    padding-top: 48px;
+}
+
+.page-reservations h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+
+
+#flight_section_titre {
+    margin-top: 25px;
+}
+/* ----- Carte vol : billet ----- */
+.flight-card {
+    border: 1px solid #E2E8F0;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(15, 23, 42, .05);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.flight-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 48px rgba(15, 23, 42, .1);
+}
+
+.flight-card .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr auto 1.4fr; /* 4 colonnes : compagnie | départ | durée | arrivée */
+    gap: 24px 32px;
+    padding: 32px;
+}
+
+/* --- Compagnie --- */
+.flight-company .card-title {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -.5px;
+    margin-bottom: 4px;
+}
+
+.flight-company p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* --- Départ / Arrivée --- */
+.flight-leg .city {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -.5px;
+    margin-bottom: 6px;
+}
+
+.flight-leg .airport {
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.flight-leg .date {
+    color: #0F172A;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* --- Durée (au milieu, avec avion) --- */
+.flight-duration {
+    align-self: center;
+    text-align: center;
+    position: relative;
+}
+
+.flight-duration p {
+    color: #C89B3C;
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+    background: #F8F3E8;
+    padding: 8px 16px;
+    border-radius: 999px;
+}
+
+/* --- Détails : passe en SECONDE LIGNE, pleine largeur --- */
+.flight-details {
+    grid-column: 1 / -1;                    /* s'étire sur toutes les colonnes */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border-top: 1px dashed #E2E8F0;         /* pointillés = style billet */
+    padding-top: 20px;
+    margin-top: 4px;
+}
+
+.flight-details p {
+    font-size: 14px;
+    color: #64748B;
+    margin: 0;
+}
+
+.flight-details .price {
+    color: #0F172A;
+    font-weight: 800;
+    font-size: 18px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    margin: 0;
+}
+
+/* ----- Section hôtel : tout centré ----- */
+.hotel_section {
+    text-align: center;              /* titre, badge et boutons centrés */
+}
+
+.hotel_section h2 {
+    margin-bottom: 12px;
+}
+/* Boutons compacts type Booking */
+.hotel-buttons {
+    display: flex;
+    justify-content: center;        /* boutons centrés */
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.btn-hotel {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 14px;                /* plus petit */
+    padding: 10px 22px;             /* plus compact */
+    border-radius: 8px;             /* coins Booking (pas pilule) */
+    cursor: pointer;
+    transition: .2s;
+    border: none;
+}
+
+.btn-hotel.primary {
+    background: #C89B3C;
+    color: #fff;
+}
+
+.btn-hotel.primary:hover {
+    background: #b3892f;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(200, 155, 60, .35);
+}
+
+.btn-hotel.secondary {
+    background: #fff;
+    color: #0F172A;
+    border: 1.5px solid #E2E8F0;
+}
+
+.btn-hotel.secondary:hover {
+    border-color: #C89B3C;
+    color: #C89B3C;
+}
+
+/* Carte plus petite + centrée */
+.hotel-form {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 28px;                  /* réduit de 36 → 28 */
+    display: grid;
+    gap: 16px;                      /* réduit de 20 → 16 */
+    max-width: 560px;               /* réduit de 700 → 560 */
+    margin: 0 auto;                 /* centrée */
+    box-shadow: 0 10px 40px rgba(15, 23, 42, .05);
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;               /* champs alignés à gauche dans la carte */
+}
+
+.hotel-form label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.hotel-form input,
+.hotel-form select {
+    width: 100%;
+    padding: 11px 14px;             /* champs plus compacts */
+    border: 1.5px solid #E2E8F0;
+    border-radius: 10px;
+    background: #F8FAFC;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0F172A;
+    box-sizing: border-box;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.hotel-form input:focus,
+.hotel-form select:focus {
+    outline: none;
+    border-color: #C89B3C;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(200, 155, 60, .15);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.price-estimate {
+    color: #64748B;
+    font-size: 14px;
+    margin: 4px 0 0;
+}
+
+.price-estimate strong {
+    color: #0F172A;
+}
+
+/* Bouton Réserver dans le form : compact aussi */
+.hotel-form .btn-hotel {
+    justify-self: center;           /* centré dans la carte */
+    margin-top: 4px;
+    padding: 12px 32px;
+}
+
+
+/* ===== Les 2 blocs côte à côte ===== */
+.top-row {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 0 auto 56px;
+    padding: 0 24px;
+}
+
+.top-row .flight_section {
+    flex: 2;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.top-row .recap_section {
+    flex: 1;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    position: sticky;
+    top: 24px;
+}
+
+/* ===== Carte récap ===== */
+.recap-card {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 24px;
+    margin-top: 45px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+}
+
+.recap-card:hover {
+     transform: translateY(-3px);
+}
+.recap-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.recap-head h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -.5px;
+    margin: 0;
+}
+
+/* Lignes */
+.recap-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.recap-row p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0;
+}
+
+.recap-row small {
+    color: #64748B;
+    font-size: 12px;
+}
+
+.recap-amount {
+    font-weight: 700;
+    font-size: 15px;
+    color: #0F172A;
+    white-space: nowrap;
+}
+
+/* Total */
+.recap-row.total {
+    border-bottom: none;
+    align-items: center;
+    padding-top: 16px;
+}
+
+.recap-row.total strong {
+    font-size: 17px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    display: block;
+}
+
+.recap-total {
+    font-size: 26px;
+    font-weight: 800;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #C89B3C;
+    letter-spacing: -.5px;
+}
+
+
+/* Bouton */
+.btn-confirm {
+    width: 100%;
+    margin-top: 16px;
+    padding: 15px;
+    background: var(--aeria-gold);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+}
+
+.btn-confirm:hover {
+    background: var(--aeria-gold);
+    transform: translateY(-1px);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 800px) {
+    .top-row {
+        flex-direction: column;
+    }
+}
+/* --- Mobile --- */
+@media (max-width: 760px) {
+    .recap-card .card-body {
+        padding: 24px 20px;
+    }
+
+    .recap-row.total strong:last-child {
+        font-size: 20px;
+    }
+}
+/* ----- Mobile ----- */
+@media (max-width: 760px) {
+    .flight-card .card-body {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .page-reservations h2 {
+        font-size: 22px;
+    }
+
+    .btn-hotel {
+        display: block;
+        margin: 0 0 12px;
+        width: 100%;
+    }
+}

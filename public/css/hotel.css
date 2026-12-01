@@ -1,0 +1,260 @@
+/* ===== Page Hôtels — scoped .page-hotels ===== */
+
+.page-hotels section {
+    max-width: 1100px;
+    margin: 0 auto 56px;
+    padding: 0 24px;
+}
+
+/* ----- Intro ----- */
+.hotels_intro {
+    text-align: center;
+    padding-top: 48px;
+}
+
+#hotels_title {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 900;
+    font-size: 44px;
+    letter-spacing: -1.3px;
+    margin-bottom: 8px;
+}
+
+#hotels_subtitle {
+    color: #64748B;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+/* ----- Formulaire de recherche ----- */
+.hotels_search_form {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) auto;  /* 5 champs + bouton */
+    gap: 14px;
+    align-items: end;
+    text-align: left;
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 10px 40px rgba(15, 23, 42, .06);
+    box-sizing: border-box;
+}
+
+.hotels_search_form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #64748B;
+    margin-bottom: 6px;
+}
+
+.hotels_search_form input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 12px;
+    background: #F8FAFC;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0F172A;
+    box-sizing: border-box;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.hotels_search_form input:focus {
+    outline: none;
+    border-color: #C89B3C;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(200, 155, 60, .15);
+}
+
+.btn-search {
+    padding: 13px 28px;
+    background: #C89B3C;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .2s, transform .1s;
+}
+
+.btn-search:hover {
+    background: #b3892f;
+    transform: translateY(-1px);
+}
+
+/* ----- Titre de la liste ----- */
+.hotels_heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.hotels_heading h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin: 0;
+}
+
+.hotels_count {
+    background: #F8F3E8;
+    color: #C89B3C;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 999px;
+}
+
+.empty_state {
+    color: #64748B;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* ----- Grille des hôtels ----- */
+.hotels_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* ----- Carte hôtel ----- */
+.hotel_card {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.hotel_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(15, 23, 42, .1);
+}
+
+.hotel_image_wrap {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #F1F5F9;
+}
+
+.hotel_image_wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .3s ease;
+}
+
+.hotel_card:hover .hotel_image_wrap img {
+    transform: scale(1.05);    /* zoom léger au survol */
+}
+
+.hotel_image_wrap.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hotel_image_wrap.placeholder i {
+    font-size: 48px;
+    color: #CBD5E1;
+}
+
+.hotel_body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.hotel_stars {
+    color: #C89B3C;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.hotel_body h3 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #0F172A;
+    margin-bottom: 6px;
+}
+
+.hotel_address {
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.hotel_desc {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.hotel_equip {
+    color: #0F172A;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hotel_equip i {
+    color: #12b981;
+}
+
+.btn-hotel-card {
+    margin-top: auto;        /* pousse le bouton en bas de carte */
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #0F172A;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-hotel-card:hover {
+    border-color: #C89B3C;
+    color: #C89B3C;
+    background: #F8F3E8;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 900px) {
+    .hotels_search_form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hotels_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hotels_search_form,
+    .hotels_grid {
+        grid-template-columns: 1fr;
+    }
+
+    #hotels_title {
+        font-size: 32px;
+    }
+}

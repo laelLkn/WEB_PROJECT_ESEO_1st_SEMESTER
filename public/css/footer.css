@@ -1,0 +1,42 @@
+.site-footer {
+    background-color: #20282D;
+    color: #F4F6F5;
+    font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.site-footer h2 {
+    margin-bottom: 1rem;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.site-footer p {
+    color: #CBD5E1;
+    line-height: 1.65;
+}
+
+.site-footer ul {
+    margin-bottom: 0;
+}
+
+.site-footer li {
+    margin-bottom: 0.65rem;
+}
+
+.site-footer a {
+    color: #CBD5E1;
+    text-decoration: none;
+    transition: color 160ms ease;
+}
+
+.site-footer a:hover {
+    color: #C89B3C;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.site-footer a:focus-visible {
+    color: #C89B3C;
+    outline: 2px solid #C89B3C;
+    outline-offset: 3px;
+}

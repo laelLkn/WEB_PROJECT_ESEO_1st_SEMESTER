@@ -1,0 +1,196 @@
+#Contact_intro_title {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 900;
+    letter-spacing: -1.3px;
+    font-size: 50px;
+    text-align: center;
+    padding-top: 25px;
+}
+
+:root {
+    --aeria-ink: #0F172A;
+    --aeria-muted: #64748B;
+    --aeria-line: #E2E8F0;
+    --aeria-gold: #C89B3C;
+    --aeria-gold-light: #F8F3E8;
+}
+
+#Contact_intro_text {
+    color: #64748B;
+    font-weight: 400;
+    font-size: 17px;
+    text-align: center;
+    max-width: 560px;   /* évite que la ligne soit trop longue */
+    margin: 0 auto ;     /* centre horizontalement */
+    padding: 0 16px;    /* petit air sur les côtés en mobile */
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 165px;
+    max-width: 1100px;  /* largeur max du bloc */
+    margin: 64px auto 0;  /* 48px en haut, auto pour centrer, 0 en bas *
+    padding: 0 40px;    /* espace à gauche ET à droite */
+}
+.contact-cards section i {
+    font-size: 28px;
+    color: var(--aeria-gold);
+    display: block;
+    margin-bottom: 12px;
+}
+
+.contact-cards section {
+    transition: transform .2s;
+    cursor: pointer;
+}
+.contact-cards section:hover {
+    transform: translateY(-4px);
+}
+
+.form_section {
+    max-width: 500px; 
+    margin: 64px auto;
+    padding: 0 24px;
+    position: relative;
+    left: -310px;
+}
+
+.form_section h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    letter-spacing: -1px;
+    text-align: center;
+    margin-bottom: 28px;
+
+}
+
+.form_contact {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 32px;
+    padding: 40px;
+    display: grid;
+    gap: 20px;
+    max-width: 100%;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 10px 40px rgba(15, 23, 42, .05);
+}
+
+.form_contact .field label {
+    display: block;
+    margin-bottom: 8px;
+}
+.form_contact .field input,
+.form_contact .field textarea {
+    width: 100%;
+    padding: 16px 18px;    /* augmente la hauteur du champ */
+    font-size: 16px;       /* texte plus grand */
+    border: 1.5px solid #E2E8F0;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.button_contact {
+    background: #C89B3C;
+    color: #fff;
+    border: none;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 14px;            /* plus petit */
+    padding: 10px 22px;         /* compact comme Booking */
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    right: -140px;
+    justify-self: center;       /* centré dans la carte */
+    transition: .2s;
+}
+
+.button_contact:hover {
+    background: #b3892f;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(200, 155, 60, .35);
+}
+
+/* ===== Titre FAQ ===== */
+.faq_section {
+    max-width: 900px;
+    margin: 64px auto;
+    padding: 0 24px;
+}
+
+.faq_section h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    letter-spacing: -1px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+/* ===== Carte FAQ ===== */
+.faq_section details {
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    transition: box-shadow .2s;
+}
+
+.faq_section details:hover {
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
+}
+
+/* ===== Ligne cliquable (question) ===== */
+.faq_section summary {
+    list-style: none;              /* enlève le triangle par défaut */
+    cursor: pointer;
+    padding: 18px 24px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #0F172A;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: color .2s;
+}
+
+
+.faq_section summary:hover {
+    color: var(--aeria-gold);                /* question en or au survol */
+}
+
+/* ===== Icône + / × ===== */
+.faq_section summary::after {
+    content: "+";
+    font-size: 26px;
+    font-weight: 300;
+    color: var(--aeria-gold);                /* ton or */
+    line-height: 1;
+    transition: transform .25s;
+    flex-shrink: 0;
+}
+
+.faq_section details[open] summary::after {
+    transform: rotate(45deg);      /* + pivote → × quand ouvert */
+}
+
+.faq_section details[open] summary {
+    color: var(--aeria-gold);
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* ===== Réponse ===== */
+.faq_section details p {
+    padding: 16px 24px 20px;
+    color:var(--aeria-muted);                /* ton muted aeria */
+    font-size: 15px;
+    line-height: 1.6;
+}

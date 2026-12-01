@@ -1,0 +1,169 @@
+/* ===== Page de connexion / inscription ===== */
+:root {
+    --aeria-ink: #0F172A;
+    --aeria-muted: #64748B;
+    --aeria-line: #E2E8F0;
+    --aeria-gold: #C89B3C;
+    --aeria-gold-light: #F8F3E8;
+}
+
+.auth_body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+    color: #0F172A;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+/* Carte centrée */
+.auth_card {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 24px;
+    padding: 40px 36px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, .08);
+}
+
+/* Logo + titre */
+.auth_logo {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.brand-link {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.site-logo {
+    display: block;
+    margin: 0 auto;
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+
+.auth_logo p {
+    color: #64748B;
+    font-size: 24px;
+    font-weight: 900;
+    margin: 0;
+
+}
+
+/* Champs */
+.auth_field {
+    margin-bottom: 18px;
+}
+
+.auth_field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #0F172A;
+}
+
+.auth_field input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 12px;
+    background: #F8FAFC;
+    font-size: 15px;
+    font-family: inherit;
+    color: #0F172A;
+    box-sizing: border-box;
+    transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+.auth_field input::placeholder {
+    color: #A8ADB8;
+}
+
+.auth_field input:focus {
+    outline: none;
+    border-color: #C89B3C;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(200, 155, 60, .15);
+}
+
+/* Bouton */
+.auth_submit {
+    width: 100%;
+    margin-top: 8px;
+    padding: 15px;
+    background: #C89B3C;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background .2s, transform .1s, box-shadow .2s;
+}
+
+.auth_submit:hover {
+    background: #b3892f;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(200, 155, 60, .35);
+}
+
+.auth_submit:active {
+    transform: translateY(0);
+}
+
+/* Liens */
+.auth_links {
+    text-align: center;
+    color: #64748B;
+    font-size: 14px;
+    margin: 16px 0 0;
+}
+
+.auth_links a {
+    color: #C89B3C;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth_links a:hover {
+    text-decoration: underline;
+}
+
+/* Ligne à 2 champs (nom / prénom) */
+.auth_row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+
+.back_home i {
+    color: var(--aeria-gold);
+    font-size: 34px;
+}
+@media (max-width: 480px) {
+    .auth_row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .auth_card {
+        padding: 32px 24px;
+    }
+}
